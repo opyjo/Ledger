@@ -42,5 +42,9 @@
     "eslint-config-next": "^16.5.1",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "^1.14.7",
+    "serialize-javascript": "^7.1.5"
   }
 }
